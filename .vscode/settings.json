@@ -1,6 +1,0 @@
-{
-    "python.analysis.extraPaths": [
-        "./soluchin/lab-2",
-        "./soluchin/lab-1"
-    ]
-}
