@@ -9,8 +9,6 @@ from lab01_solution import create_heap_file, insert_record_to_file, get_all_reco
 
 SCHEMA_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'schema.json')
 
-
-
 # Schema helpers
 
 def load_schema(path=SCHEMA_FILE):
