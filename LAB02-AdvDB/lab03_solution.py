@@ -2,8 +2,7 @@ import operator
 import re
 import struct
 
-from heap_file import create_heap_file
-from lab02_solution import (load_schema, get_table, parse_type,
+from lab02_solution import (create_heap_file, load_schema, get_table, parse_type,
                             insert_structured_record, read_all_structured_records)
 
 # Comparison operators allowed in WHERE, and the Python function that applies each one

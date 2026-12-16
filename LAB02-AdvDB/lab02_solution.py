@@ -1,8 +1,11 @@
 import json
 import os
 import struct
+import sys
 
-from heap_file import create_heap_file, insert_record_to_file, get_all_record_from_file
+# Lab 01 code is imported from its own folder
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'lab01-AdvDB'))
+from lab01_solution import create_heap_file, insert_record_to_file, get_all_record_from_file
 
 SCHEMA_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'schema.json')
 
